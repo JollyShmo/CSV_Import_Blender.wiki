@@ -1,4 +1,4 @@
-## List of working games with RenderDoc:
+## List of working PC games with RenderDoc:
 > * Bendy and the Dark Revival
 > * Bioshock Remastered 1
 > * Bioshock Remastered 2
