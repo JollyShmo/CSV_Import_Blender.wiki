@@ -36,7 +36,9 @@
 This is useful since during loading models everything doesn't get loaded at once, if you export multiple csv files of everything you want i.e. hands, head, hair, legs, are cut up in chunks. So I made this tool to aid in combining the parts. After that using the CSV Blender Add-on you can import the whole model. (⚠ please note that the bigger the models are the longer it takes to combine the file.)
 
 Before use make sure you have the current Python and PyQt5 installed.
-Navigate to the folder and run `pip install -r requirements.txt`
+Navigate to the folder and run 
+
+`pip install -r requirements.txt`
 
 
 ## How to use this CSV Combiner application:
