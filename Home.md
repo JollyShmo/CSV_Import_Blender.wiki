@@ -24,8 +24,12 @@
 
 *`Connection Method`* Always keep on `Faces` unless debugging.
 
-*`Clean Up Loose Geometry`* preforms a selecting non attached edges and points and removes them.
+*`Clean Up Loose Geometry`* performs a selecting non attached edges and points and removes them.
 
-*`Shade Smooth`* preforms a auto-smooth shade
+*`Shade Smooth`* performs a auto-smooth shade
 
 *`Center Object`* centers the mesh when imported (if unchecked it will place it where it was in scene from in-game)
+
+# Extra Python Tools
++ CSV Combo: combine multiple csv files into one before importing to Blender. 
+This is useful since during loading models everything doesn't get loaded at once, if you export multiple csv files of everything you want i.e. hands, head, hair, legs, are cut up in chunks. So I made this tool to aid in combining the parts. After that using the CSV Blender Add-on you can import the whole model. (⚠ please note that the bigger the models are the longer it takes to combine the file.)
