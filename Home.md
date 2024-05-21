@@ -34,3 +34,34 @@
 + CSV Combo: Is a python tool to combine multiple csv files into one before importing to Blender. 
 
 This is useful since during loading models everything doesn't get loaded at once, if you export multiple csv files of everything you want i.e. hands, head, hair, legs, are cut up in chunks. So I made this tool to aid in combining the parts. After that using the CSV Blender Add-on you can import the whole model. (⚠ please note that the bigger the models are the longer it takes to combine the file.)
+
+## How to use this CSV Combiner application:
+
++ Select Files:
+
+Click on the "Select Files" button to open a file dialog.
+Navigate to the directory containing your CSV files.
+Select one or more CSV files by holding down the CTRL key and clicking on the desired files.
+Click "Open" to confirm your selection.
+Combine Files:
+
++ After selecting your files, click on the "Combine Files" button.
+The application will start combining the selected CSV files.
+A progress bar will appear to indicate the progress of the combination process.
+View Combined Data:
+
++ Once the combination process is complete, the combined data will be displayed in a table below the buttons.
+Each row represents a line from the combined CSV files, and columns represent the individual values separated by commas.
+Export Combined Data:
+
++ Click on the "Export CSV" button to save the combined data as a single CSV file.
+A file dialog will appear to choose the location and name of the exported CSV file.
+Click "Save" to export the data.
+Additional Information:
+
++ You can toggle additional information about the application by clicking the question mark button ("❔").
+This information provides steps on how to use the application and what each button does.
+Clear Data:
+
++ To start over, click on the "Clear" button.
+This will reset the selected files, combined data, and clear the table display.
