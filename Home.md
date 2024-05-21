@@ -30,7 +30,7 @@
 
 *`Center Object`* centers the mesh when imported (if unchecked it will place it where it was in scene from in-game)
 
-## [CSV Combo](https://github.com/JollyShmo/CSV_Import_Blender/releases/download/v4.2.2/CSV_COMBO-v1.0.zip)
+## [CSV Combo](https://github.com/JollyShmo/CSV_Import_Blender/releases/download/v4.2.2/CSV_COMBO_v1.1.zip)
 + CSV Combo: Is a python tool to combine multiple csv files into one before importing to Blender. 
 
 This is useful since during loading models everything doesn't get loaded at once, if you export multiple csv files of everything you want i.e. hands, head, hair, legs, are cut up in chunks. So I made this tool to aid in combining the parts. After that using the CSV Blender Add-on you can import the whole model. (⚠ please note that the bigger the models are the longer it takes to combine the file.)
