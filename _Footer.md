@@ -1,1 +1,1 @@
-⚠ *The above might have change due to continual updating*
+⚠ *The above might look different, due to continual updating*
